@@ -109,7 +109,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions"/>
 </p>
 
-## 💻 Coding Profiles
+<!-- ## 💻 Coding Profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/Auggie_1/">
@@ -127,7 +127,7 @@
   <b>LeetCode:</b> 350+ Problems Solved | Contest Rating: 1860<br/>
   <b>Codeforces:</b> 600+ Rating | 50+ Problems Solved<br/>
   <b>CodeChef:</b> 1713 Rating | 3★ (Division 2)
-</p>
+</p> -->
 
 ## 🤝 Connect With Me
 
