@@ -1,39 +1,156 @@
-[![MasterHead](https://user-images.githubusercontent.com/109351602/202650321-7f4da361-f98f-4345-8df4-adf352a11322.gif)]()
-<h1 align="center">Hi 👋, I'm Tarun Ruwali</h1>
-<h3 align="center">A passionate and aspiring software developer from India 🇮🇳 </h3>
+# Hey 👋, I'm Tarun Ruwali!
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tarun-ruwali&label=Profile%20views&color=0e75b6&style=flat" alt="tarun-ruwali" /> </p>
-
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tarun-ruwali&no-frame=true&margin-w=10&theme=darkhub&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="tarun-ruwali" /></a> </p> -->
-
-[![trophy](https://github-trophies.vercel.app/?username=TaruN-Ruwali&theme=darkhub)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-
-<p align="left"> <a href="https://twitter.com/tarun161005" target="blank"><img src="https://img.shields.io/twitter/follow/tarun161005?logo=twitter&style=for-the-badge" alt="tarun161005" /></a> </p>
-<img align="right" alt="coding" width="400" src="https://miro.medium.com/v2/resize:fit:1400/1*VMmvImch6VU5pc2VktY1uw.gif">
-- 🌱 I’m currently learning <b>C++</b>
-
-- 💬 Ask me about **Python,HTML,CSS,C**
-
-- 📫 How to reach me **tarunruwali1610@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/tarun161005" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tarun161005" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/tarun-ruwali-5504a530a?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3balq%2fr5psrcoso8cu6sftgq%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/tarun-ruwali-5504a530a?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3balq%2fr5psrcoso8cu6sftgq%3d%3d" height="30" width="40" /></a>
-<a href="https://instagram.com/ft._.tarun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ft._.tarun" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/tarun_ruwali/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/tarun_ruwali/" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/tarunruwali1610" target="blank"><img align="center" src="https://art.npanuhin.me/SVG/Codeforces/Codeforces.colored.svg" alt="https://codeforces.com/profile/tarunruwali1610" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/adroit_epic_78" target="blank"><img align="center" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/codechef.svg" alt="https://www.codechef.com/users/adroit_epic_78" height="30" width="40" /></a>
-  
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="40px" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Banner" width="100%" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tarun-ruwali&show_icons=true&locale=en&layout=compact" alt="tarun-ruwali" /></p>
+<p align="center">
+  <b>Software Developer | AI/ML Enthusiast | Open Source Contributor</b>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tarun-ruwali&show_icons=true&locale=en" alt="tarun-ruwali" /></p>
+## 📌 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tarun-ruwali&" alt="tarun-ruwali" /></p>
+- 🎓 Computer Science undergraduate at **Graphic Era Hill University**.
+- 💻 Passionate about building scalable software, intelligent systems, and real-world applications.
+- 🤖 Exploring **Machine Learning, Computer Vision, and Geospatial AI**.
+- ☁️ Vice Lead at **AWS Student Builder Group, GEHU**, promoting cloud learning and student innovation.
+- 🏆 Hackathon winner with projects focused on AI-powered solutions and impactful technology.
+- 🌱 Currently exploring open-source development, cloud computing, and advanced software engineering.
+
+## 💼 Experience
+
+**Software Developer Intern | Varadhast Innovations**
+- Developed native Android functionality using Kotlin and integrated it with React Native.
+- Optimized application persistence using WatermelonDB and implemented OTP-based authentication with Supabase.
+
+**Vice Lead | AWS Student Builder Group, GEHU**
+- Organized ideathons, hackathons, and technical events.
+- Conducted hands-on AWS Skill Builder sessions and mentored students pursuing AWS certifications.
+
+## 🚀 Featured Projects
+
+### 🌍 RAHAT — Disaster Triage & Rescue Prioritization
+**Python · FastAPI · PyTorch · Rust · Vue.js · Geospatial AI**
+
+- Built an end-to-end disaster triage platform that generates rescue-priority maps for floods, earthquakes, and fire events.
+- Integrated Sentinel-2 imagery, road networks, hospitals, and WorldPop population data.
+- Implemented SHA-256 output hashing for audit integrity and 40+ automated tests.
+
+### 🛰️ NETRA — AI-Powered Satellite Image Super-Resolution
+**Python · PyTorch · ONNX Runtime · FastAPI · OpenCV · Solidity**
+
+- Developed a satellite image super-resolution system capable of 4× upscaling (10m to 2.5m GSD).
+- Implemented hallucination-aware confidence maps using MC-Dropout, spectral angle, and cycle consistency.
+- Built a blockchain-based provenance system using Solidity and Polygon Amoy.
+
+## 🏆 Achievements
+
+- 🥇 **1st Place — Build for India Hackathon.**
+- 🏅 **Best Project in Category (AI/ML)** and multiple other hackathon awards.
+- 🎯 **SBI Youth Ideathon:** Selected among the Top 60 teams across India at IIT Delhi.
+- ☁️ Earned **4 AWS Skill Badges**: Cloud Quest, Well-Architected Proficient, Networking Core, and Cloud Essentials.
+- 🚀 Participated in national-level hackathons and collaborative software development initiatives.
+
+## 📊 GitHub Stats & Trophies
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TaruN-Ruwali&show_icons=true&theme=github_dark&hide_border=true" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=TaruN-Ruwali&theme=nightowl&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TaruN-Ruwali&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=TaruN-Ruwali&theme=algolia&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+## 🛠️ Languages & Technologies
+
+### Programming Languages
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="SQL"/>
+</p>
+
+### AI/ML & Computer Vision
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="PyTorch"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="48" height="48" alt="OpenCV"/>
+</p>
+
+### Backend & Frameworks
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="48" height="48" alt="FastAPI"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="48" height="48" alt="Rust"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue.js"/>
+</p>
+
+### Database & Cloud
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="48" height="48" alt="SQLite"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" height="48" alt="AWS"/>
+</p>
+
+### Tools & Platforms
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="48" height="48" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="48" height="48" alt="GitHub Actions"/>
+</p>
+
+## 💻 Coding Profiles
+
+<p align="center">
+  <a href="https://leetcode.com/u/Auggie_1/">
+    <img src="https://img.shields.io/badge/LeetCode-350%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="https://codeforces.com/profile/tarunruwali1610">
+    <img src="https://img.shields.io/badge/Codeforces-600%2B-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+  <a href="https://www.codechef.com/users/adroit_epic_78">
+    <img src="https://img.shields.io/badge/CodeChef-1713%20Rating-brown?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <b>LeetCode:</b> 350+ Problems Solved | Contest Rating: 1860<br/>
+  <b>Codeforces:</b> 600+ Rating | 50+ Problems Solved<br/>
+  <b>CodeChef:</b> 1713 Rating | 3★ (Division 2)
+</p>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/TaruN-Ruwali">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tarunruwali1610@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building, learning, and contributing — one commit at a time. 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile! ⭐ Feel free to explore my repositories and connect.</sub>
+</p>
